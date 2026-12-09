@@ -3,7 +3,7 @@ name = "swde-extraction"
 version = "0.1.0"
 description = "swde-extraction — schema-guided field extraction from real product/listing web pages (SWDE, 8 verticals). Single-turn, verifiable reward with a strict-schema mode that closes a GRPO format hack."
 requires-python = ">=3.11"
-dependencies = []
+dependencies = ["verifiers>=0.5.0"]
 
 [build-system]
 requires = ["hatchling"]
