@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.venv/
+data/
+results/**/preds*
+runs/
+hub/swde_extraction/swde_extraction/data/

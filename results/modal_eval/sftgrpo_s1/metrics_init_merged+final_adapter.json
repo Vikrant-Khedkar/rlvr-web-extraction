@@ -1,0 +1,81 @@
+{
+ "model": "/runs/sftgrpo_s1/train_s1/init_merged",
+ "lora": "/runs/sftgrpo_s1/train_s1/final_adapter",
+ "data": "val.jsonl",
+ "n": 400,
+ "samples": 1,
+ "temperature": 0.0,
+ "modes": {
+  "no_think": {
+   "all": {
+    "n": 400,
+    "reward": 0.9069,
+    "exact": 0.8907,
+    "parse_fail": 0.0,
+    "extra_keys": 0.0
+   },
+   "by_vertical": {
+    "auto": {
+     "n": 50,
+     "reward": 0.7,
+     "exact": 0.7,
+     "parse_fail": 0.0,
+     "extra_keys": 0.0
+    },
+    "book": {
+     "n": 50,
+     "reward": 0.9512,
+     "exact": 0.9325,
+     "parse_fail": 0.0,
+     "extra_keys": 0.0
+    },
+    "camera": {
+     "n": 50,
+     "reward": 0.9806,
+     "exact": 0.8933,
+     "parse_fail": 0.0,
+     "extra_keys": 0.0
+    },
+    "job": {
+     "n": 50,
+     "reward": 0.9923,
+     "exact": 0.99,
+     "parse_fail": 0.0,
+     "extra_keys": 0.0
+    },
+    "movie": {
+     "n": 50,
+     "reward": 0.8288,
+     "exact": 0.825,
+     "parse_fail": 0.0,
+     "extra_keys": 0.0
+    },
+    "nbaplayer": {
+     "n": 50,
+     "reward": 0.82,
+     "exact": 0.82,
+     "parse_fail": 0.0,
+     "extra_keys": 0.0
+    },
+    "restaurant": {
+     "n": 50,
+     "reward": 0.9872,
+     "exact": 0.97,
+     "parse_fail": 0.0,
+     "extra_keys": 0.0
+    },
+    "university": {
+     "n": 50,
+     "reward": 0.995,
+     "exact": 0.995,
+     "parse_fail": 0.0,
+     "extra_keys": 0.0
+    }
+   },
+   "gen_s": 10.7,
+   "mean_out_tokens": 51.9,
+   "truncated": 0.0,
+   "out_tok_per_s": 1948.9
+  }
+ }
+}

@@ -1,0 +1,32 @@
+{
+ "model": "HuggingFaceTB/SmolLM3-3B",
+ "train_file": "train.jsonl",
+ "output_dir": "/content/job/v4",
+ "lora_r": 32,
+ "lora_alpha": 64,
+ "kill_min_mean_length": 8,
+ "kill_max_clipped_ratio": 0.5,
+ "grpo": {
+  "max_steps": 200,
+  "per_device_train_batch_size": 4,
+  "gradient_accumulation_steps": 16,
+  "num_generations": 8,
+  "max_completion_length": 512,
+  "learning_rate": 2e-05,
+  "lr_scheduler_type": "constant_with_warmup",
+  "warmup_steps": 10,
+  "use_vllm": true,
+  "vllm_mode": "colocate",
+  "vllm_gpu_memory_utilization": 0.35,
+  "vllm_max_model_length": 4096,
+  "chat_template_kwargs": {
+   "enable_thinking": false
+  },
+  "save_strategy": "steps",
+  "save_steps": 25,
+  "seed": 0
+ },
+ "max_prompt_tokens": 3300,
+ "oversample_empty": 3,
+ "grader_strict": true
+}
